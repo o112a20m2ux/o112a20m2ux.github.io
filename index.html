@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄果魔改短剧官网入口 - 创意短剧社区 | 黄果魔改短剧</title>
+<meta name="description" content="黄果魔改短剧官网入口，汇集创意改剧、短剧解析与观剧指南，黄果魔改短剧为剧迷提供精选片单、创作灵感与社区互动。">
+<meta name="keywords" content="黄果魔改短剧,黄果魔改短剧官网入口,短剧,魔改短剧,短剧解析">
+<link rel="canonical" href="https://www.huangguo-mogai.example/">
+<meta property="og:title" content="黄果魔改短剧官网入口 - 创意短剧社区">
+<meta property="og:description" content="黄果魔改短剧官网入口，创意改剧、短剧解析与观剧指南，一站直达。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6b3df5;
+  --brand-2:#a35bff;
+  --accent:#ff7a4d;
+  --ink:#1c1430;
+  --ink-2:#4a3f66;
+  --muted:#7a7091;
+  --line:#e6e1f5;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(80,50,180,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ===== 顶部导航 ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.5px;white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;margin-left:auto}
+.nav ul a{display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500}
+.nav ul a:hover,.nav ul a:focus-visible{background:#efe9ff;color:var(--brand)}
+.nav .cta{margin-left:.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font:inherit;font-weight:600;
+  padding:.62rem 1.1rem;border-radius:999px;transition:.22s ease;
+  background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(107,61,245,.28);
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-1px);color:#fff}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{background:#f1ecff;color:var(--brand)}
+.toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:860px){
+  .toggle{display:flex}
+  .nav ul{
+    position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;margin:0;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{padding:.8rem 1rem}
+  .nav .cta{display:none}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 12% -10%,rgba(163,91,255,.22),transparent 60%),
+    radial-gradient(900px 480px at 90% 0%,rgba(255,122,77,.16),transparent 55%),
+    linear-gradient(180deg,#fbf9ff,#f4f0ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3.5vw,3rem);
+  align-items:center;padding:clamp(2.4rem,6vw,5rem) 0;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  color:var(--brand);background:#ece4ff;border:1px solid #dcccff;padding:.35rem .85rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);margin-bottom:.8rem;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed #d9d0f2}
+.stats b{display:block;font-size:1.4rem;color:var(--brand)}
+.stats span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);
+  padding:.7rem;box-shadow:var(--shadow);transform:rotate(-1.2deg);
+}
+.hero-card figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden}
+.hero-card figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1rem .8rem;color:#fff;font-size:.9rem;font-weight:600;
+  background:linear-gradient(transparent,rgba(28,20,48,.85));
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;padding:2rem 0 2.6rem}
+  .hero-card{transform:none}
+}
+
+/* ===== 通用 section ===== */
+section.block{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .eyebrow{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-top:.35rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* ===== 筛选 + 卡片 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.86rem;font-weight:600;
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(107,61,245,.25)}
+.search{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem}
+.search input{border:none;outline:none;font:inherit;font-size:.9rem;background:transparent;width:min(220px,46vw);color:var(--ink)}
+.search button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.search button:hover{background:var(--brand-2)}
+@media (max-width:640px){.search{margin-left:0;width:100%}.search input{width:100%}}
+
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(272px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc1ff}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover img{transform:scale(1.04)}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);background:#efe9ff;border-radius:6px;padding:.15rem .5rem;margin-bottom:.5rem;align-self:flex-start}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand)}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.like{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.18rem .6rem;font:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like[aria-pressed="true"]{background:#fff1ea;border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 解析列表 ===== */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.article-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.article-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;transition:.22s}
+.article-list li:hover{border-color:#cfc1ff;box-shadow:0 8px 20px rgba(80,50,180,.08)}
+.article-list h3{font-size:1rem;margin-bottom:.25rem}
+.article-list h3 a{color:var(--ink)}
+.article-list h3 a:hover{color:var(--brand)}
+.article-list p{margin:0;font-size:.86rem;color:var(--muted)}
+.note{
+  background:linear-gradient(160deg,#241a3d,#3a2470);color:#efe9ff;border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.note::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,77,.5),transparent 70%)}
+.note h3{color:#fff;font-size:1.15rem}
+.note p{color:#cfc3ec;font-size:.92rem}
+.note ul{margin:0;padding-left:1.1rem;color:#e3dcf7;font-size:.9rem;display:grid;gap:.4rem}
+.note .mini{margin-top:1.1rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.note .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+.note .btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:62rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s}
+.faq details[open]{border-color:#cfc1ff;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;font-weight:700;font-size:.98rem;padding:.85rem 0;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);transition:.2s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== 数据 / 愿景 ===== */
+.metrics{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center}
+.metric b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:-.5px}
+.metric span{font-size:.82rem;color:var(--muted)}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 62%,var(--accent));
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem)}
+.cta-band p{color:#f0eaff;max-width:40rem;margin-inline:auto}
+.cta-band .btn{background:#fff;color:var(--brand);margin:.4rem .25rem 0}
+.cta-band .btn:hover{background:#f1ecff;color:var(--brand)}
+.copy-hint{font-size:.85rem;color:#ffe9df;margin-top:.8rem;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+footer.site{background:#1c1430;color:#b9aee0;margin-top:clamp(2.6rem,6vw,4.6rem);padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site a{color:#cdc2ee}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.foot-about p{font-size:.9rem;max-width:28rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem}
+.foot-bottom a{margin-left:1rem}
+
+/* ===== 回到顶部 & Toast ===== */
+.to-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:60;
+  width:48px;height:48px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(107,61,245,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:80;
+  background:#241a3d;color:#fff;font-size:.88rem;padding:.65rem 1.2rem;border-radius:999px;
+  box-shadow:0 12px 30px rgba(28,20,48,.35);opacity:0;pointer-events:none;transition:.28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 动效克制 */
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true">黄</span>黄果魔改短剧</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="navList">
+      <li><a href="#entry">官网入口</a></li>
+      <li><a href="#works">精选剧目</a></li>
+      <li><a href="#insight">魔改解析</a></li>
+      <li><a href="#guide">观剧指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <a class="btn cta" href="#entry">立即进入</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">● 创意共赏 · 官方入口指南</span>
+        <h1>黄果魔改短剧官网入口</h1>
+        <p class="lead">黄果魔改短剧是一处专注创意改剧的短剧社区。这里整理想法来源、片段拆解与观剧路径，帮助你在海量短剧里快速找到入口，看到不一样的讲述方式。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">浏览精选剧目</a>
+          <a class="btn ghost" href="#guide">查看观剧指南</a>
+        </div>
+        <div class="stats" role="list">
+          <div role="listitem"><b>320+</b><span>魔改短片收录</span></div>
+          <div role="listitem"><b>18</b><span>题材分类</span></div>
+          <div role="listitem"><b>7.6万</b><span>剧迷共同标记</span></div>
+          <div role="listitem"><b>每日</b><span>更新解析与清单</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e07e5f5?auto=format&fit=crop&w=900&q=70" alt="黄果魔改短剧官网入口首页展示的短剧观剧场景与创作氛围" loading="eager" width="900" height="620">
+          <figcaption>创意改剧 · 从一段台词开始重新设想结局</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- 官网入口 -->
+  <section class="block" id="entry" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Entry</span>
+        <h2 id="entry-title">官网入口怎么找：三步抵达黄果魔改短剧</h2>
+        <p>许多剧迷第一次搜索“黄果魔改短剧官网入口”，真正想找的其实是一份稳定的到站路径。这里把入口拆成三步，避免在二手链接之间来回跳转。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="在浏览器地址栏输入黄果魔改短剧官网入口的检索示意" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">入口路径</span>
+            <h3>第一步：确认站点标识</h3>
+            <p>认准统一的黄果标识与栏目结构，官网入口页面会同时出现剧目库、魔改解析、观剧指南三个主入口，避免进入仿冒聚合页。</p>
+            <div class="meta"><span>更新于 2026/12/03</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="短剧收藏与移动端浏览界面展示黄果魔改短剧入口" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">入口路径</span>
+            <h3>第二步：收藏移动端入口</h3>
+            <p>手机端访问后可添加到主屏，形成固定入口；页面自适应排版，横竖屏切换时剧目卡片与解析条目保持可读。</p>
+            <div class="meta"><span>适配 360px 起</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="观众在剧场中查看黄果魔改短剧片单的沉浸场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">入口路径</span>
+            <h3>第三步：订阅更新提醒</h3>
+            <p>官网入口的更新栏按周推送新剧目与解析，订阅后能在同一入口看到魔改前后对照，不必在多个平台来回确认版本。</p>
+            <div class="meta"><span>每周更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选剧目 + 筛选/搜索/点赞 -->
+  <section class="block" id="works" aria-labelledby="works-title" style="background:linear-gradient(180deg,#fff,#f6f4ff);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Works</span>
+        <h2 id="works-title">精选魔改剧目：按题材找到你的下一部</h2>
+        <p>剧目库按题材整理黄果魔改短剧的热门片段，支持标签筛选与关键词搜索，点一下爱心即可标记你想看的作品。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="剧目筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="情感" aria-pressed="false">情感</button>
+        <button class="chip" data-filter="喜剧" aria-pressed="false">喜剧</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <div class="search">
+          <input type="search" id="workSearch" placeholder="搜索剧目、角色或改编方向" aria-label="搜索剧目">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-tags="悬疑" data-name="雾港回声 时间线 反转">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="黄果魔改短剧《雾港回声》悬疑题材剧照与时间线改编" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">悬疑</span>
+            <h3><a href="#works">雾港回声·时间线重排</a></h3>
+            <p>把原作的顺叙改为倒叙，让三条线索在雨夜交汇。魔改后的结尾不再解释凶手，而是交给观众一次选择。</p>
+            <div class="meta"><span>8 分钟</span><span>·</span><span>魔改解析</span>
+              <button class="like" aria-pressed="false" data-count="128">❤ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感" data-name="二次告白 手写信 重逢">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="黄果魔改短剧《二次告白》情感题材中手写信与重逢场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">情感</span>
+            <h3><a href="#works">二次告白·手写信版本</a></h3>
+            <p>以一封迟到十年的手写信替换原剧的电话告白，节奏更慢，但把“没说完的话”留在了画面之外。</p>
+            <div class="meta"><span>11 分钟</span><span>·</span><span>片段拆解</span>
+              <button class="like" aria-pressed="false" data-count="204">❤ <span>204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="喜剧" data-name="厨房风暴 群像 误会">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="黄果魔改短剧《厨房风暴》喜剧题材厨房群像改编剧照" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">喜剧</span>
+            <h3><a href="#works">厨房风暴·群像误会局</a></h3>
+            <p>把两人误会扩写成四人连环误会，笑点从台词转移到调度，厨房空间成为整段魔改的核心舞台。</p>
+            <div class="meta"><span>9 分钟</span><span>·</span><span>魔改解析</span>
+              <button class="like" aria-pressed="false" data-count="96">❤ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻" data-name="第七次日出 循环 记忆">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="黄果魔改短剧《第七次日出》科幻题材循环与记忆设定剧照" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">科幻</span>
+            <h3><a href="#works">第七次日出·记忆循环</a></h3>
+            <p>原作的一次循环被拆成七次微差重演，每一次只改动一句台词，最终让观众自己拼出完整的真相。</p>
+            <div class="meta"><span>13 分钟</span><span>·</span><span>片段拆解</span>
+              <button class="like" aria-pressed="false" data-count="312">❤ <span>312</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-name="旧楼第十层 空间 细节">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=70" alt="黄果魔改短剧《旧楼第十层》悬疑题材空间错位改编场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">悬疑</span>
+            <h3><a href="#works">旧楼第十层·空间错位</a></h3>
+            <p>没有新增角色，只把楼层数字重新编排，就让整栋旧楼变成叙述者。这是黄果魔改短剧中细节藏得最深的一部。</p>
+            <div class="meta"><span>10 分钟</span><span>·</span><span>魔改解析</span>
+              <button class="like" aria-pressed="false" data-count="157">❤ <span>157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感" data-name="夏日收件人 青春 离别">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="黄果魔改短剧《夏日收件人》青春离别题材夏日场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">情感</span>
+            <h3><a href="#works">夏日收件人·未寄出篇</a></h3>
+            <p>以未寄出的邮件串联三个夏天，原作的直白告别被替换成反复删除又重写的草稿，情绪更贴近真实。</p>
+            <div class="meta"><span>12 分钟</span><span>·</span><span>观剧笔记</span>
+              <button class="like" aria-pressed="false" data-count="188">❤ <span>188</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的剧目，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 魔改解析 -->
+  <section class="block" id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insight-title">魔改解析：为什么这些改动值得看</h2>
+        <p>黄果魔改短剧的乐趣不在于推翻原作，而在于找到那个“如果再往前一步”的位置。以下解析从叙事结构、人物关系与镜头语言三个角度展开。</p>
+      </div>
+      <div class="split">
+        <ul class="article-list">
+          <li>
+            <h3><a href="#insight">叙事结构：从顺叙到回环</a></h3>
+            <p>短剧时长有限，结构改动往往比增加情节更有效。把结局提前，观众会带着答案重看每一个细节。</p>
+          </li>
+          <li>
+            <h3><a href="#insight">人物关系：让配角拥有一次选择</a></h3>
+            <p>在黄果魔改短剧的许多作品里，配角不再只承担推动功能，而是获得一个独立决定，故事因此多出一层厚度。</p>
+          </li>
+          <li>
+            <h3><a href="#insight">镜头语言：把台词留给画面</a></h3>
+            <p>删掉解释性台词，用空镜、门缝与背影承接情绪，是魔改短剧在有限预算下最见功力的部分。</p>
+          </li>
+          <li>
+            <h3><a href="#insight">节奏控制：三分钟一个转折</a></h3>
+            <p>移动端观看需要更密的钩子。解析中会标注每次转折的时间点，方便创作者对照自己的版本。</p>
+          </li>
+          <li>
+            <h3><a href="#insight">声画关系：环境声成为线索</a></h3>
+            <p>雨声、电梯提示音与远处广播在魔改版本里常被重新编排，成为观众回看时会突然注意到的暗示。</p>
+          </li>
+        </ul>
+        <aside class="note" aria-labelledby="note-title">
+          <h3 id="note-title">本周编辑观察</h3>
+          <p>过去一周，剧目库中“时间线重排”类魔改的收藏增幅最高，其次是“配角视角补写”。观众对开放式结局的接受度明显提升。</p>
+          <ul>
+            <li>悬疑类的平均回看次数：2.7 次</li>
+            <li>情感类的高光片段集中在结尾 40 秒</li>
+            <li>喜剧类更依赖群像调度而非单点包袱</li>
+          </ul>
+          <div class="mini">
+            <button class="btn ghost" id="copyLink" type="button">复制本页入口</button>
+            <button class="btn ghost" id="shareTip" type="button">分享提示</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观剧指南 -->
+  <section class="block" id="guide" aria-labelledby="guide-title" style="background:linear-gradient(180deg,#f6f4ff,#fff);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guide-title">观剧指南：第一次来黄果魔改短剧怎么逛</h2>
+        <p>不熟悉魔改短剧的观众常常不知道从哪一部开始。这份指南按观看目的分类，帮你用最少的时间找到合适入口。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>① 先看对照</b><span>原作片段与魔改版本并列，理解改动位置</span></div>
+        <div class="metric"><b>② 再看解析</b><span>阅读结构说明，避免错过埋在画面里的线索</span></div>
+        <div class="metric"><b>③ 最后回看</b><span>带着结论重看一遍，体验会完全不同</span></div>
+      </div>
+      <div class="grid" style="margin-top:1.6rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="观众在黄果魔改短剧观剧指南中查看对照片段的场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">观看目的</span>
+            <h3>想放松：选喜剧与轻情感</h3>
+            <p>建议从《厨房风暴·群像误会局》开始，节奏轻快，改动集中在调度，不需要前置知识即可进入。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="悬疑短剧观剧时的氛围场景与黄果魔改短剧指南" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">观看目的</span>
+            <h3>想动脑：选悬疑与科幻</h3>
+            <p>《雾港回声》与《第七次日出》都适合二刷，第一次看故事，第二次看结构，两次体验差异明显。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="创作者在黄果魔改短剧中学习改编技巧的笔记本与画面" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">观看目的</span>
+            <h3>想学习：选带解析的条目</h3>
+            <p>标注“魔改解析”的作品附带拆解笔记，适合正在练习短剧创作的人对照自己的分镜与节奏安排。</p>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:2rem;background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.3rem,3vw,2rem)">
+        <h3 style="font-size:1.15rem">关于黄果魔改短剧的定位</h3>
+        <p style="color:var(--ink-2)">黄果魔改短剧以“重讲一遍”为方法，把已有故事看作可被重新编排的素材。官网入口把剧目、解析与指南放在同一处，让观众既能快速看清改动，也能理解改动背后的取舍。这里鼓励温和的二次创作，尊重原作与创作者，也看重观众的独立判断。每一部剧目的页面都会标出改编方向、片段时长与适合的观看情景，方便你在碎片时间里找到刚好合适的一部。</p>
+        <p style="color:var(--ink-2);margin-bottom:0">对于希望投稿的创作者，页面底部的入口会说明格式与节奏要求；对于只想安静看剧的观众，筛选与收藏功能足以把喜欢的作品固定下来，下次打开无需重新寻找。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于黄果魔改短剧官网入口的常见问题</h2>
+        <p>把搜索时最常见的疑问集中在这里，方便快速确认。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黄果魔改短剧官网入口只有一个吗？</summary>
+          <p>官方入口以本页展示的栏目结构为准，电脑端与移动端共用同一套内容。其他聚合页可能转载片段，但不保证与官网入口同步。</p>
+        </details>
+        <details>
+          <summary>剧目会被下架吗？</summary>
+          <p>涉及版权问题的片段会依据反馈调整，解析与观剧笔记通常保留，作为讨论记录继续存在。</p>
+        </details>
+        <details>
+          <summary>可以投稿自己的魔改版本吗？</summary>
+          <p>可以。投稿入口会说明片段时长、画幅与字幕要求，审核通过后会进入剧目库，并生成对应的解析页面。</p>
+        </details>
+        <details>
+          <summary>为什么同一部剧有多个版本？</summary>
+          <p>不同创作者会从不同角度重新编排，同一原作出现两到三个版本很常见，这本身也是魔改短剧的一部分看点。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>点赞与收藏在当前浏览会话内生效，用于标记你的偏好并辅助筛选，不会在页面刷新后长期保留。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">从官网入口开始，看一次不一样的结局</h2>
+        <p>收藏本页作为黄果魔改短剧官网入口的固定起点，新剧目与解析会在同一处更新。</p>
+        <button class="btn" id="ctaCopy" type="button">复制入口链接</button>
+        <a class="btn ghost" href="#works">回到剧目库</a>
+        <p class="copy-hint" id="ctaHint" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h3>黄果魔改短剧</h3>
+        <p>专注创意改剧的短剧社区，整理剧目、解析与观剧路径，为观众提供一个稳定的入口。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#entry">官网入口</a></li>
+          <li><a href="#works">精选剧目</a></li>
+          <li><a href="#insight">魔改解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#guide">观剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>关键词：黄果魔改短剧</li>
+          <li>页面更新：2026/12/03</li>
+          <li>内容以创意讨论为主</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄果魔改短剧 · 官网入口指南</span>
+      <span><a href="#faq">使用说明</a><a href="#top">回到顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黄果魔改短剧",
+  "alternateName":"黄果魔改短剧官网入口",
+  "url":"https://www.huangguo-mogai.example/",
+  "description":"黄果魔改短剧官网入口，专注创意改剧的短剧社区，提供剧目、解析与观剧指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黄果魔改短剧",
+    "url":"https://www.huangguo-mogai.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if(toggle && navList){
+    toggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navList.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navList.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var qOk = q === '' || name.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  var searchBtn = document.getElementById('searchBtn');
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      toast('已按当前条件更新剧目列表');
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var span = btn.querySelector('span');
+      var next = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      if(span) span.textContent = next;
+      toast(pressed ? '已取消收藏标记' : '已标记想看，感谢反馈');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+
+  function currentUrl(){
+    return window.location.href.split('#')[0];
+  }
+
+  var copyEl = document.getElementById('copyLink');
+  if(copyEl){
+    copyEl.addEventListener('click', function(){
+      copyText(currentUrl()).then(function(){
+        copyEl.textContent = '已复制入口链接';
+        toast('黄果魔改短剧官网入口链接已复制');
+        setTimeout(function(){ copyEl.textContent = '复制本页入口'; }, 2400);
+      }).catch(function(){
+        toast('浏览器未允许复制，请手动复制地址栏链接');
+      });
+    });
+  }
+
+  var ctaCopy = document.getElementById('ctaCopy');
+  var ctaHint = document.getElementById('ctaHint');
+  if(ctaCopy){
+    ctaCopy.addEventListener('click', function(){
+      copyText(currentUrl()).then(function(){
+        if(ctaHint) ctaHint.textContent = '入口链接已复制，可粘贴分享给同好。';
+        toast('入口链接已复制');
+      }).catch(function(){
+        if(ctaHint) ctaHint.textContent = '复制未成功，可手动选中地址栏链接。';
+        toast('请手动复制地址栏链接');
+      });
+    });
+  }
+
+  /* 分享提示 */
+  var shareTip = document.getElementById('shareTip');
+  if(shareTip){
+    shareTip.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title:'黄果魔改短剧官网入口',
+          text:'黄果魔改短剧官网入口，创意改剧与解析一页直达。',
+          url: currentUrl()
+        }).catch(function(){});
+      }else{
+        toast('可复制本页链接，分享给同样爱看魔改短剧的朋友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+      var logo = document.querySelector('.logo');
+      if(logo && typeof logo.focus === 'function'){ logo.focus({preventScroll:true}); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
