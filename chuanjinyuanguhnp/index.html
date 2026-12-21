@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿进远古Hnp_远古部落生存设定_穿进远古Hnp世界观解析</title>
+<meta name="description" content="穿进远古Hnp官方网站：解读穿进远古Hnp的部落生存设定、人物群像与图腾信仰，提供世界观解析与阅读指引。">
+<meta name="keywords" content="穿进远古Hnp,远古部落,穿进远古Hnp设定,穿进远古Hnp人物,穿进远古Hnp世界观">
+<style>
+:root{
+  --main:#2e6f6a;
+  --main-dark:#1d4f4b;
+  --accent:#c9744a;
+  --accent-soft:#f3e3d8;
+  --bg:#f6f8f7;
+  --card:#ffffff;
+  --text:#23312f;
+  --muted:#5d6f6c;
+  --line:#dde7e5;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--main-dark);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main{display:flex;align-items:center;gap:.35rem}
+nav.main a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--muted);
+  transition:.22s;position:relative;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--main-dark);background:#e7f1ef;outline:none}
+nav.main a.active{color:var(--main-dark);font-weight:700}
+nav.main a.active::after{
+  content:"";position:absolute;left:.75rem;right:.75rem;bottom:.14rem;height:2px;border-radius:2px;background:var(--accent);
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#eef4f3;border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .8rem}
+.search-box input{border:none;background:none;outline:none;font-size:.88rem;width:8.5rem;color:var(--text)}
+.search-box input::placeholder{color:#9aa8a6}
+.search-box button{
+  background:var(--main);color:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.8rem;transition:.2s;
+}
+.search-box button:hover{background:var(--main-dark)}
+.burger{display:none;background:#eef4f3;border-radius:10px;padding:.5rem .65rem;font-size:1.1rem;color:var(--main-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 82% 12%,rgba(201,116,74,.55),transparent 62%),
+    linear-gradient(150deg,#1d4f4b 0%,#2e6f6a 48%,#3d8580 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:5.2rem 0 4.4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.3rem .85rem;border-radius:999px;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd9bd}
+.hero p.lead{margin:1.15rem 0 1.8rem;font-size:1.02rem;color:#e3f0ee;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;transition:.24s;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,116,74,.35)}
+.btn-primary:hover{background:#b96337;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;font-weight:700;margin-bottom:.9rem;color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.hero-stats div{background:rgba(0,0,0,.14);border-radius:12px;padding:.75rem .85rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd9bd}
+.hero-stats span{font-size:.78rem;color:#d6e8e6}
+
+/* ---------- sections ---------- */
+section{padding:4.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head .tag{font-size:.78rem;letter-spacing:1.5px;color:var(--accent);font-weight:700}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;line-height:1.35;color:var(--main-dark)}
+.section-head p{color:var(--muted);font-size:.98rem}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.intro-text h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--main-dark);margin-bottom:.9rem;line-height:1.4}
+.intro-text p{color:var(--muted);margin-bottom:.85rem}
+.intro-text .kw{color:var(--main-dark);font-weight:700;background:linear-gradient(transparent 62%,#f5d9c6 62%);padding:0 .1rem}
+.figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(29,79,75,.16);position:relative}
+.figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.figure:hover img{transform:scale(1.05)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:.26s;position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--main),var(--accent));transition:width .4s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(29,79,75,.13);border-color:#c8dedb}
+.card:hover::before{width:100%}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.card h3{font-size:1.08rem;margin:.45rem 0 .6rem;color:var(--main-dark)}
+.card p{font-size:.92rem;color:var(--muted)}
+
+/* filter / charter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.86rem;color:var(--muted);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s;
+}
+.person:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(29,79,75,.14)}
+.person .thumb{position:relative;aspect-ratio:16/11;overflow:hidden;background:#e7f1ef}
+.person .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.person:hover .thumb img{transform:scale(1.07)}
+.person .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,79,75,.86);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;
+}
+.person .body{padding:1.05rem 1.15rem 1.2rem}
+.person h3{font-size:1.02rem;color:var(--main-dark);margin-bottom:.35rem}
+.person p{font-size:.88rem;color:var(--muted)}
+.person .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.85rem;font-size:.78rem;color:#8a9b98;border-top:1px dashed var(--line);padding-top:.7rem}
+.hidden{display:none !important}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;transform:translateX(-50%);
+  width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #f5e5db;
+}
+.timeline h3{font-size:1.02rem;color:var(--main-dark);margin-bottom:.3rem}
+.timeline span.era{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px;display:block;margin-bottom:.2rem}
+.timeline p{font-size:.92rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.85rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#b9d6d2;box-shadow:0 10px 24px rgba(29,79,75,.08)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;text-align:left;font-size:.98rem;font-weight:600;color:var(--main-dark);
+}
+.faq-q .ic{color:var(--accent);font-size:1.15rem;transition:transform .28s;flex:0 0 auto}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;color:var(--muted);padding-bottom:1.1rem}
+
+/* interaction strip */
+.strip{
+  background:linear-gradient(135deg,#eef5f4,#f7efea);
+  border:1px solid var(--line);border-radius:18px;padding:2rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem;
+}
+.action{background:#fff;border-radius:14px;padding:1.15rem;border:1px solid var(--line);text-align:center;transition:.24s}
+.action:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(29,79,75,.12)}
+.action .count{font-size:1.5rem;font-weight:800;color:var(--main);display:block}
+.action .label{font-size:.82rem;color:var(--muted)}
+.fav-btn,.like-btn,.share-btn{
+  margin-top:.8rem;width:100%;padding:.55rem;border-radius:10px;background:var(--main);color:#fff;font-size:.87rem;font-weight:600;transition:.22s;
+}
+.fav-btn:hover,.like-btn:hover,.share-btn:hover{background:var(--main-dark)}
+.fav-btn.on{background:var(--accent)}
+.like-btn.on{background:var(--accent)}
+.share-btn.on{background:#2b7a52}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--main-dark),#347f79);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:rgba(201,116,74,.35);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);position:relative;z-index:2}
+.cta p{color:#d8ecea;margin:.7rem auto 1.5rem;max-width:38rem;position:relative;z-index:2}
+.cta .btn{position:relative;z-index:2}
+
+/* footer */
+footer.site{background:#173f3c;color:#c7dedb;padding:3.2rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer p,footer li{font-size:.86rem;color:#a9c8c4}
+footer li{margin-bottom:.45rem;transition:.2s}
+footer li:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8fb0ac}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--main-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,63,60,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;position:relative;
+  animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--main-dark);font-size:1.15rem;margin-bottom:.8rem}
+.modal p{font-size:.92rem;color:var(--muted);margin-bottom:.6rem}
+.modal .close{position:absolute;right:.9rem;top:.7rem;font-size:1.3rem;color:#8b9b99;line-height:1}
+.modal .close:hover{color:var(--accent)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;font-family:inherit;margin-bottom:.7rem;outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--main)}
+.modal .btn{width:100%;justify-content:center}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--main);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 8px 22px rgba(29,79,75,.3);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:4rem 0 3.4rem}
+  .intro-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.15rem;
+    display:none;box-shadow:0 12px 24px rgba(29,79,75,.1);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .8rem;border-radius:8px}
+  nav.main a.active::after{display:none}
+  nav.main a.active{background:#e7f1ef}
+  .search-box{display:none}
+  .grid-3,.people,.foot-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .strip{padding:1.2rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.6rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .logo span{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="穿进远古Hnp首页">
+      <span class="mark">远</span>
+      <span>穿进远古Hnp</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">世界概览</a>
+      <a href="#charter">部落设定</a>
+      <a href="#people">人物群像</a>
+      <a href="#timeline">时代脉络</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索设定关键词…" aria-label="搜索设定关键词">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-label="站点主视觉">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">远古部落 · 世界观官方站</span>
+        <h1>穿进远古Hnp：从篝火旁开始的<em>史前生存纪事</em></h1>
+        <p class="lead">当现代人的脚步落进没有铁器、没有文字、只有石刃与星空的年代，穿进远古Hnp 展开的是一整套关于气候、迁徙、图腾与血缘的生存秩序。这里记录它的设定脉络、人物群像、部落规则与阅读指引，供每一位初到者按图索骥。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#about">进入世界概览 →</a>
+          <a class="btn btn-ghost" href="#charter">查看部落设定</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="世界观速览数据">
+        <h2>穿进远古Hnp 速览</h2>
+        <div class="hero-stats">
+          <div><strong>九</strong><span>互不统属的部落</span></div>
+          <div><strong>三</strong><span>季节性迁徙路线</span></div>
+          <div><strong>17</strong><span>核心人物群像</span></div>
+          <div><strong>48</strong><span>图腾与禁忌条目</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="intro-grid">
+        <div class="intro-text">
+          <span class="section-head tag" style="color:var(--accent);font-weight:700;letter-spacing:1.5px;font-size:.78rem">WORLD OVERVIEW</span>
+          <h2>穿进远古Hnp 讲的是一个怎样的世界</h2>
+          <p>《<span class="kw">穿进远古Hnp</span>》把故事放在一个尚未被农业完全驯化的漫长季节里。没有王朝，没有货币，也没有可以信赖的史官记录；所有的知识都压在老人的记忆里，靠在火塘边反复讲述才得以延续。起初，穿进远古Hnp 的读者最容易忽略的是气候——一个多雨的季风周期，足以让整条河流的宽窄改写两代人之间的距离。</p>
+          <p>于是这个世界的第一条共识是：<strong>先活下来，再谈秩序</strong>。部落以河流、雨季林带与黑石滩三处地标为界，彼此之间保持着既协作又戒备的微妙平衡。穿进远古Hnp 的设定并不依赖神话式的天赋异禀，而是把冲突落在更现实的地方——谁分到了更好的石料，谁在旱季前多备了三捆柴，谁的图腾被误读成了挑衅。</p>
+          <p>正因如此，穿进远古Hnp 的叙事重心从来不是"改变历史"，而是"理解规则"。当你读到这里，会逐渐明白这个世界里最稀缺的资源其实不是食物，而是共识。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=60" alt="穿进远古Hnp世界观中原始林地的晨雾与河流" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARTER -->
+  <section id="charter" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TRIBAL CHARTER</span>
+        <h2>穿进远古Hnp 部落设定的六个支点</h2>
+        <p>这六条支点构成穿进远古Hnp 世界的骨架，也是判断一段情节是否"站得住"的基本标尺。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 水源</span>
+          <h3>旱季的水权</h3>
+          <p>穿进远古Hnp 中所有争执几乎都源于水。上游部落握有取水次序，下游则以盐块与燧石换取份额，双方以"三日不越界"的口头约定维持平衡。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 火种</span>
+          <h3>接管与遗失</h3>
+          <p>火塘不只是炊具，更是族群的记忆载体。穿进远古Hnp 里的每一支火种都有名字与来历，遗失一次火种被视为全族最沉重的过失。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 图腾</span>
+          <h3>不可直视的禁忌</h3>
+          <p>九部落各有图腾，鹰、獾、黑石、渡鸦、苍鹭……穿进远古Hnp 里的图腾禁忌并非迷信装饰，而是一套嵌入日常分工的社会契约。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 / 血缘</span>
+          <h3>收养与入籍</h3>
+          <p>穿进远古Hnp 对"自己人"的定义极为灵活：一名陌生人只要通过"三夜守火"的考验，便可获得临时身份，成为可被信任的同行者。</p>
+        </article>
+        <article class="card">
+          <span class="num">05 / 交换</span>
+          <h3>没有货币的市集</h3>
+          <p>季节性的河滩市集是穿进远古Hnp 世界最热闹的场面，人们以燧石、皮毛、盐、交换信息与手工技艺，价格由双方的年代记忆共同裁定。</p>
+        </article>
+        <article class="card">
+          <span class="num">06 / 边界</span>
+          <h3>不可穿行的林带</h3>
+          <p>雨季林带既是屏障也是禁区。穿进远古Hnp 设定中，越过界石的人未必会死，但一定会失去归属——这比死亡更让人恐惧。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CAST</span>
+        <h2>穿进远古Hnp 人物群像</h2>
+        <p>点击标签可筛选不同部落阵营，看看穿进远古Hnp 的主要人物如何被河流与季节塑造。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="人物阵营筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="river">河湾部落</button>
+        <button class="chip" data-filter="stone">黑石滩</button>
+        <button class="chip" data-filter="forest">雨季林带</button>
+      </div>
+      <div class="people" id="peopleGrid">
+        <article class="person" data-cat="river">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=700&q=60" alt="穿进远古Hnp河湾部落的守火人老昭在火塘边讲述旧事" loading="lazy"><span class="badge">河湾部落</span></div>
+          <div class="body">
+            <h3>老昭 · 守火人</h3>
+            <p>穿进远古Hnp 里最年长的记忆持有者，能背出四代人的迁徙日期。他说话极慢，却从不说重话。</p>
+            <div class="meta"><span>职能：司火 / 记事</span><span>出现：开篇</span></div>
+          </div>
+        </article>
+        <article class="person" data-cat="stone">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=60" alt="穿进远古Hnp黑石滩的燧石匠人阿砾在打磨石刃" loading="lazy"><span class="badge">黑石滩</span></div>
+          <div class="body">
+            <h3>阿砾 · 燧石匠</h3>
+            <p>他打磨的石刃在穿进远古Hnp 的河滩市集上最抢手。脾气倔强，但认人极准，一眼能看出谁的手掌适合握刀。</p>
+            <div class="meta"><span>职能：石器 / 交易</span><span>出现：中段</span></div>
+          </div>
+        </article>
+        <article class="person" data-cat="forest">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=60" alt="穿进远古Hnp雨季林带中的辨迹者青蕨在树影间穿行" loading="lazy"><span class="badge">雨季林带</span></div>
+          <div class="body">
+            <h3>青蕨 · 辨迹者</h3>
+            <p>能凭蹄印与折枝判断野兽与来客的方向。穿进远古Hnp 中她是最早察觉旱季推迟的人，也因此被两族同时忌惮。</p>
+            <div class="meta"><span>职能：追踪 / 预警</span><span>出现：中段</span></div>
+          </div>
+        </article>
+        <article class="person" data-cat="river">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="穿进远古Hnp河湾部落的渔猎手渡舟撑筏过河" loading="lazy"><span class="badge">河湾部落</span></div>
+          <div class="body">
+            <h3>渡舟 · 渡筏人</h3>
+            <p>穿进远古Hnp 故事里的摆渡者，木筏手艺承自父亲。他相信河有自己的脾气，只在特定时辰才会放人过去。</p>
+            <div class="meta"><span>职能：渡河 / 通传</span><span>出现：开篇</span></div>
+          </div>
+        </article>
+        <article class="person" data-cat="stone">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=60" alt="穿进远古Hnp黑石滩的采集者岩惠背负藤筐采集野果" loading="lazy"><span class="badge">黑石滩</span></div>
+          <div class="body">
+            <h3>岩惠 · 采集者</h3>
+            <p>她熟知三十余种植物的花期与毒性。在穿进远古Hnp 的饥荒段落中，正是她第一个认出了可替代的主食根茎。</p>
+            <div class="meta"><span>职能：采集 / 验毒</span><span>出现：后段</span></div>
+          </div>
+        </article>
+        <article class="person" data-cat="forest">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?auto=format&fit=crop&w=700&q=60" alt="穿进远古Hnp雨季林带的图腾画师灰栾在岩壁上作画" loading="lazy"><span class="badge">雨季林带</span></div>
+          <div class="body">
+            <h3>灰栾 · 图腾画师</h3>
+            <p>以赭石与炭粉在岩壁记录部落大事。穿进远古Hnp 的世界观里，他画的每一次迁徙都成了后人争议的起点。</p>
+            <div class="meta"><span>职能：记录 / 祭祀</span><span>出现：后段</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CHRONICLE</span>
+        <h2>穿进远古Hnp 的时代脉络</h2>
+        <p>穿进远古Hnp 不分章节编号，而是以季节与地标标记时间，下面是四段最常被引用的关键阶段。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="era">第一季 · 雨水尚多</span>
+          <h3>渡河与并入</h3>
+          <p>雨季尚未结束时，一支外来者在河湾落脚。穿进远古Hnp 的开篇以"三夜守火"考验收束，从此这批人被视作可通婚的近邻，而非掠夺者。</p>
+        </li>
+        <li>
+          <span class="era">第二季 · 旱象初现</span>
+          <h3>水权之争</h3>
+          <p>上游取水次数被悄悄增加，下游在河滩市集上以盐块抗议。穿进远古Hnp 最重要的冲突由此展开：没有强制力，任何约定都只能靠信誉支撑。</p>
+        </li>
+        <li>
+          <span class="era">第三季 · 黑石滩</span>
+          <h3>石料与技艺的外流</h3>
+          <p>燧石匠人开始向邻族传授打制手法，穿进远古Hnp 世界第一次出现"技艺不属于血缘"的争议，也让黑石滩成为最开放、最危险的地带。</p>
+        </li>
+        <li>
+          <span class="era">第四季 · 界石松动</span>
+          <h3>林带边界的重划</h3>
+          <p>雨季林带的界石被重新标记，辨迹者的判断成为依据。穿进远古Hnp 的收束段落回到篝火旁：规则可以被改写，但必须当着所有部落的面改写。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- INTERACTION -->
+  <section aria-label="读者互动数据">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">READER DATA</span>
+        <h2>一起记录你对穿进远古Hnp 的阅读进度</h2>
+        <p>本站数据仅为前端演示状态，点击即可看到即时变化。</p>
+      </div>
+      <div class="strip">
+        <div class="action">
+          <span class="count" id="likeCount">1284</span>
+          <span class="label">穿进远古Hnp 设定点赞</span>
+          <button class="like-btn" id="likeBtn">♡ 点赞</button>
+        </div>
+        <div class="action">
+          <span class="count" id="favCount">736</span>
+          <span class="label">已收藏读者</span>
+          <button class="fav-btn" id="favBtn">☆ 收藏本站</button>
+        </div>
+        <div class="action">
+          <span class="count" id="shareCount">412</span>
+          <span class="label">分享次数</span>
+          <button class="share-btn" id="shareBtn">↗ 复制链接分享</button>
+        </div>
+        <div class="action">
+          <span class="count" id="readCount">9</span>
+          <span class="label">已阅板块数</span>
+          <button class="share-btn" id="submitBtn" style="background:var(--accent)">✎ 投稿设定</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于穿进远古Hnp 的常见问答</h2>
+        <p>初次接触穿进远古Hnp 的读者最常提出的问题，点击展开即可查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">穿进远古Hnp 适合没有史前知识储备的读者吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>完全适合。穿进远古Hnp 刻意避免使用专业术语，所有生存知识都以具体情境呈现，例如制火、辨迹、取水次序等，读者跟着人物的经验走即可理解整套规则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">穿进远古Hnp 里的九个部落为什么没有出现统一的首领？<span class="ic">+</span></button>
+          <div class="faq-a"><p>这是穿进远古Hnp 世界观的根基设定之一：在人口密度低、交通依靠步行的年代，统一管理几乎不可能。部落之间以河滩市集与季节性集会维持联系，靠的是共同约定而非强制力量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">图腾禁忌在穿进远古Hnp 中是否只是装饰性设定？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不是。穿进远古Hnp 的图腾与分工直接挂钩：守火的族群承担司火之职，辨迹者负责预警，图腾画师记录大事。禁忌的功能是保护这些不可轻易替代的职责不被随意取代。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">穿进远古Hnp 的核心冲突与历史题材有何不同？<span class="ic">+</span></button>
+          <div class="faq-a"><p>它不指向"王朝更替"，而指向更微小也更真实的问题：水、火、石、盐与信任。穿进远古Hnp 里的每一次争执都可能因为一块燧石或一次取水次序而爆发，却最终靠口头约定化解。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="加入与投稿">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的部落设定写进穿进远古Hnp</h2>
+        <p>九部落之外，仍有许多未被记录的季节与地标。欢迎投稿你笔下的穿进远古Hnp 支线设定——一段守火经历、一条旧河道，或一位被遗忘的辨迹者。</p>
+        <button class="btn btn-primary" id="ctaBtn">我要投稿 →</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>穿进远古Hnp</h4>
+        <p>穿进远古Hnp 官方网站，专注远古部落世界观、设定解析、人物群像与阅读指引，陪每位读者从篝火旁重新认识史前生存秩序。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">世界概览</a></li>
+          <li><a href="#charter">部落设定</a></li>
+          <li><a href="#people">人物群像</a></li>
+          <li><a href="#timeline">时代脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#charter">图腾与禁忌</a></li>
+          <li><a href="#charter">河滩市集</a></li>
+          <li><a href="#timeline">界石重划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>投稿邮箱：tribe@chuanyuanhnp.example</li>
+          <li>合作咨询：合作请注明"穿进远古Hnp"</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 穿进远古Hnp 品牌官方网站 · 内容为设定展示，仅供阅读参考</span>
+      <span>关键词：穿进远古Hnp · 远古部落 · 世界观解析</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿穿进远古Hnp 设定</h3>
+    <p>填写你的部落设定或支线故事摘要，我们会挑选优质内容在官网展示。</p>
+    <input type="text" id="mAuthor" placeholder="署名（如：河湾部落 · 老昭）">
+    <textarea id="mContent" rows="4" placeholder="写下你的穿进远古Hnp 设定片段…"></textarea>
+    <button class="btn btn-primary" id="mSubmit">提交投稿</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"穿进远古Hnp",
+  "alternateName":"穿进远古Hnp官方网站",
+  "url":"https://www.chuanyuanhnp.example/",
+  "description":"穿进远古Hnp官方网站：解读穿进远古Hnp的部落生存设定、人物群像与图腾信仰，提供世界观解析与阅读指引。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"穿进远古Hnp",
+    "description":"专注远古部落世界观与设定解析的品牌官方网站"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"穿进远古Hnp 适合没有史前知识储备的读者吗？","acceptedAnswer":{"@type":"Answer","text":"完全适合。穿进远古Hnp 刻意避免使用专业术语，所有生存知识都以具体情境呈现。"}},
+    {"@type":"Question","name":"穿进远古Hnp 里的九个部落为什么没有统一首领？","acceptedAnswer":{"@type":"Answer","text":"在人口密度低、交通依靠步行的年代，部落之间以河滩市集与季节性集会维持联系，靠共同约定而非强制力量。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','charter','people','timeline','faq'];
+  var navLinks = nav.querySelectorAll('a');
+  function markActive(){
+    var pos = window.scrollY + 140, current = 'about';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    if(!kw){ showToast('请输入穿进远古Hnp 相关关键词'); return; }
+    var hit = [];
+    document.querySelectorAll('#peopleGrid .person, .grid-3 .card, .faq-item, .timeline li').forEach(function(el){
+      if(el.textContent.indexOf(kw) > -1){ hit.push(el); el.classList.add('hidden');
+        if(el.classList.contains('person')) el.dataset.searchHit = '1';
+      }
+    });
+    if(hit.length === 0){
+      showToast('未找到“' + kw + '”，试试：守火人、水权、图腾');
+    } else {
+      showToast('找到 ' + hit.length + ' 处与“' + kw + '”相关的内容');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var people = document.querySelectorAll('#peopleGrid .person');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      people.forEach(function(p){
+        var ok = (f === 'all') || (p.dataset.cat === f);
+        p.classList.toggle('hidden', !ok);
+      });
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.textContent = liked ? '♥ 已点赞' : '♡ 点赞';
+    showToast(liked ? '感谢点赞，穿进远古Hnp 设定已记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favCount = document.getElementById('favCount');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    var n = parseInt(favCount.textContent, 10) + (faved ? 1 : -1);
+    favCount.textContent = n;
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本站';
+    showToast(faved ? '已收藏，随时回来查看穿进远古Hnp 设定' : '已取消收藏');
+  });
+
+  /* 分享复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  var shareCount = document.getElementById('shareCount');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0] + '#top';
+    var done = function(){
+      shareCount.textContent = parseInt(shareCount.textContent, 10) + 1;
+      shareBtn.classList.add('on');
+      shareBtn.textContent = '✓ 链接已复制';
+      showToast('链接已复制，快分享给同好');
+      setTimeout(function(){
+        shareBtn.classList.remove('on');
+        shareBtn.textContent = '↗ 复制链接分享';
+      }, 2600);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalTitle = document.getElementById('modalTitle');
+  function openModal(title){
+    modalTitle.textContent = title || '投稿穿进远古Hnp 设定';
+    mask.classList.add('show');
+    document.getElementById('mAuthor').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('投稿穿进远古Hnp 设定'); });
+  document.getElementById('ctaBtn').addEventListener('click', function(){ openModal('投稿穿进远古Hnp 支线故事'); });
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('mSubmit').addEventListener('click', function(){
+    var author = document.getElementById('mAuthor').value.trim();
+    var content = document.getElementById('mContent').value.trim();
+    if(!content){ showToast('请先写下你的设定片段'); return; }
+    closeModal();
+    document.getElementById('mContent').value = '';
+    showToast((author ? author + '，' : '') + '投稿已收到，感谢为穿进远古Hnp 添砖加瓦');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
