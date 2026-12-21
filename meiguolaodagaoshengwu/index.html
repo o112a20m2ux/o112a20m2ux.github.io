@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国佬大搞生物柴油_美国生物柴油产业扩张_生物柴油政策与产能</title>
+<meta name="description" content="深度观察美国佬大搞生物柴油的产业动向：从政策补贴、原料结构到产能扩张与出口格局，解析生物柴油的机遇、隐忧与未来走向。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c56;
+  --brand-2:#14786e;
+  --accent:#c8832a;
+  --accent-2:#e0a04a;
+  --ink:#182226;
+  --muted:#5b6b70;
+  --line:#dbe4e2;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,92,86,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:.6rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:800;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;flex:0 0 auto;
+}
+.logo-text{font-size:1.06rem}
+.logo-text small{display:block;font-weight:500;color:var(--muted);font-size:.7rem;letter-spacing:.08em}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand);font-size:1.1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  text-decoration:none;padding:.5rem .78rem;border-radius:9px;font-size:.95rem;
+  color:var(--muted);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e7f2f0;color:var(--brand)}
+.main-nav a[aria-current="page"]{color:var(--brand);font-weight:700}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(9,52,49,.94) 8%,rgba(15,92,86,.80) 48%,rgba(200,131,42,.55) 100%),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:60%;border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3.2rem,8vw,5.6rem) 0 clamp(2.6rem,6vw,4.4rem)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.32rem .8rem;border-radius:999px;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.2rem);line-height:1.25;margin:1rem 0 .8rem;
+  letter-spacing:.01em;max-width:26ch;
+}
+.hero p.lead{font-size:clamp(1rem,2.2vw,1.12rem);max-width:60ch;color:#e3f1ee;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.4rem;font-weight:700;font-size:.95rem;text-decoration:none;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#20160a;box-shadow:0 8px 22px rgba(200,131,42,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--accent-2)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;
+  background:rgba(255,255,255,.22);border-radius:14px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-stats div{background:rgba(6,38,36,.5);padding:1rem 1.1rem}
+.hero-stats b{display:block;font-size:clamp(1.25rem,3vw,1.7rem);letter-spacing:.01em}
+.hero-stats span{font-size:.82rem;color:#cfe6e2}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+section h2{font-size:clamp(1.4rem,3.4vw,2.05rem);line-height:1.35;margin:0 0 .7rem}
+section h3{font-size:1.08rem;margin:0 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* Overview */
+.overview{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.overview-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.overview-grid p{color:#3c4c50}
+.overview-figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.overview-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.7rem .9rem;background:#f7fbfa;border-top:1px solid var(--line);
+}
+
+/* Timeline / points */
+.points{display:grid;gap:1rem;margin:1.6rem 0 0;padding:0;list-style:none}
+.points li{
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  background:#f8fcfb;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+}
+.points b.num{
+  width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.86rem;flex:0 0 auto;
+}
+.points strong{display:block}
+.points span{color:var(--muted);font-size:.93rem}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6d1}
+.card figure{margin:0;overflow:hidden;background:#eef5f4}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  background:#e7f2f0;color:var(--brand-2);padding:.2rem .6rem;border-radius:999px;
+}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.4rem}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 220px;min-width:200px;
+}
+.search-box input{border:0;outline:0;padding:.4rem 0;flex:1;font-size:.93rem;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.45rem .9rem;cursor:pointer;font-size:.86rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.filter-note{font-size:.86rem;color:var(--muted);width:100%;margin:0}
+
+/* Data band */
+.data-band{background:linear-gradient(135deg,#0b4641,#12635a);color:#eaf5f3}
+.data-band h2{color:#fff}
+.data-band .section-head p{color:#bfdbd6}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.6rem}
+.metric{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:1.1rem 1.2rem;
+}
+.metric b{display:block;font-size:clamp(1.4rem,3.6vw,2rem);line-height:1.2}
+.metric span{font-size:.86rem;color:#c8e2de}
+.metric em{display:block;font-style:normal;font-size:.8rem;color:var(--accent-2);margin-top:.3rem}
+
+/* Article list */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#b9d6d1;box-shadow:var(--shadow)}
+.article-top{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:.35rem}
+.article h3{margin:0 0 .4rem;font-size:1.06rem}
+.article p{margin:0;color:#45565b;font-size:.95rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.85rem}
+.mini{
+  border:1px solid var(--line);background:#f8fcfb;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.mini:hover,.mini:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:#e7f2f0;color:var(--brand);border-color:#b9d6d1;font-weight:700}
+.mini.active{background:var(--accent);color:#1d1409;border-color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:.1rem 0 1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#fdf6ec,#eef6f4);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.cta-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{margin-bottom:.6rem}
+.cta p{color:var(--muted)}
+
+/* Footer */
+.site-footer{background:#0b3b37;color:#c6dedb;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:.95rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.site-footer a{text-decoration:none;color:#c6dedb}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9dbfba;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#0b3b37;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,92,86,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .overview-grid,.cta-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 14px 26px rgba(24,34,38,.10);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{display:block;padding:.62rem .7rem}
+  .hero h1{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .faq-item.open .faq-a{max-height:520px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="美国佬大搞生物柴油 首页">
+      <span class="logo-mark" aria-hidden="true">BD</span>
+      <span class="logo-text">美国佬大搞生物柴油<small>BIODIESEL INDUSTRY WATCH</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" aria-current="page">产业概览</a></li>
+        <li><a href="#drivers">三大驱动</a></li>
+        <li><a href="#data">数据面板</a></li>
+        <li><a href="#watchlist">观察清单</a></li>
+        <li><a href="#risk">风险与争议</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">专题观察 · 2026年12月</span>
+      <h1>美国佬大搞生物柴油，全球油脂与燃料市场正在被重新洗牌</h1>
+      <p class="lead">从联邦清洁燃料激励到州级低排放标准，从废弃油脂集散到可再生柴油一体化装置，美国佬大搞生物柴油的动作已经传导至高蛋白原料、海运贸易和农业种植结构。这篇专题把政策、产能、原料与争议放在同一张图上看清。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#drivers">阅读核心解析</a>
+        <a class="btn btn-ghost" href="#watchlist">查看观察清单</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>约 370 万吨</b><span>年度生物柴油名义产能规模</span></div>
+        <div><b>28 个州</b><span>拥有在运或扩建的掺混产能</span></div>
+        <div><b>1:1.4</b><span>废弃油脂与豆油原料替换比参考</span></div>
+        <div><b>15 个月</b><span>新建装置从审批到投产的典型周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="overview" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>产业概览：为什么美国佬大搞生物柴油不再是口号</h2>
+        <p>过去十年，美国佬大搞生物柴油的路径从“补贴驱动”转向“合规驱动”——炼油与物流企业必须靠低碳燃料填补强制减排目标，生物柴油由此从边缘产品变成战略原料。</p>
+      </div>
+      <div class="overview-grid">
+        <div>
+          <p>生物柴油在美国市场的地位变化，核心在于一套彼此叠加的规则：可再生能源掺混义务要求燃料供应商逐年提高可再生燃料占比，加州等州的低碳燃料标准则按碳强度定价，油脂类燃料因为碳强度显著低于石化柴油而获得溢价。在这两套机制下，美国佬大搞生物柴油的动力从政策红利，转变成企业合规成本管理的一部分。</p>
+          <p>与早期以大豆油为主、掺混比例较低的阶段不同，当前产业更强调原料的多样性与可核查性。废弃食用油、动物脂肪、餐饮废油、进口棕榈油残余物被大量纳入体系，随之而来的是对原料追溯、碳足迹核算和防止欺诈的监管升级。对中游而言，谁掌握稳定的原料集散网络，谁就掌握了定价权；对下游而言，掺混、储运和加油站基础设施的改造成本，决定了生物柴油能否真正进入日常消费场景。</p>
+          <ul class="points">
+            <li><b class="num">1</b><span><strong>政策合规成为主引擎</strong><span>强制掺混与低碳标准形成双重激励，燃料商更看重合规成本而非单纯油价差。</span></span></li>
+            <li><b class="num">2</b><span><strong>原料结构快速多元化</strong><span>豆油占比被压缩，废弃油脂与动物脂肪的集散、预处理能力成为产业瓶颈。</span></span></li>
+            <li><b class="num">3</b><span><strong>装置向一体化和大产能集中</strong><span>可再生柴油与生物柴油混线生产，港口附近的大型装置更具规模优势。</span></span></li>
+          </ul>
+        </div>
+        <figure class="overview-figure">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=70" alt="美国中西部农田与豆油原料供应链场景，对应生物柴油原料扩张" loading="lazy">
+          <figcaption>豆油与废弃油脂是当前美国佬大搞生物柴油的两大原料支柱，种植结构与回收体系同时被牵动。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="drivers">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Key Drivers</span>
+        <h2>美国佬大搞生物柴油的三大驱动力量</h2>
+        <p>把复杂的产业变化拆成三条主线：规则、原料、装置。三者互相制约，也共同决定了未来数年生物柴油的边际增量在哪里。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=70" alt="能源设施与低碳燃料生产装置示意，体现生物柴油合规驱动" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">规则驱动</span>
+            <h3>合规成本替代价格套利</h3>
+            <p>强制掺混义务、低碳燃料标准和州级信用交易，让生物柴油获得稳定溢价。企业比拼的不再是谁买得便宜，而是谁能用更低碳强度的原料拿到更多信用额度，这直接改写了采购逻辑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1621451537084-482c73073a0f?auto=format&fit=crop&w=800&q=70" alt="餐饮废弃油脂回收容器，对应生物柴油废弃油脂原料集散" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">原料驱动</span>
+            <h3>废弃油脂从边角料变成硬通货</h3>
+            <p>餐饮废油、屠宰脂肪的收购价近年被反复抬高，筛选、脱胶、脱金属等预处理环节的门槛提高。原料端一旦出现掺假或溯源不清，整批燃料的合规价值都会打折。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="化工炼厂装置与生物柴油产能扩建场景" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">装置驱动</span>
+            <h3>一体化装置拉高规模门槛</h3>
+            <p>生物柴油与可再生柴油共线运行，让装置能在柴油调和组分和航空燃油组分之间切换。靠近港口、拥有铁路装卸能力的大型园区更容易低成本获取原料并出口成品。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="data-band" id="data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Data Panel</span>
+        <h2>数据面板：美国佬大搞生物柴油的几个可量化切面</h2>
+        <p>以下指标按行业口径整理，用于观察产业扩张的节奏与结构变化，便于理解产能、原料与掺混端之间的错配。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>370 万吨</b><span>在运与在建生物柴油名义产能</span><em>同比扩张约 9.6%</em></div>
+        <div class="metric"><b>21%</b><span>掺混燃料中再生柴油组分占比</span><em>较三年前提升 7 个百分点</em></div>
+        <div class="metric"><b>1,050 万吨</b><span>可收集废弃油脂年处理能力</span><em>预处理产能仍是短板</em></div>
+        <div class="metric"><b>4.6 美元</b><span>每加仑低碳信用隐含价值区间中值</span><em>随政策调整波动明显</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="watchlist">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Watchlist</span>
+        <h2>观察清单：跟踪美国佬大搞生物柴油的十个切口</h2>
+        <p>按主题筛选或直接搜索，快速定位与生物柴油相关的政策、原料、产能与争议条目。列表内容会随市场变化持续更新。</p>
+      </div>
+      <div class="filters" role="group" aria-label="筛选观察清单">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="政策" aria-pressed="false">政策</button>
+        <button class="chip" data-filter="原料" aria-pressed="false">原料</button>
+        <button class="chip" data-filter="产能" aria-pressed="false">产能</button>
+        <button class="chip" data-filter="贸易" aria-pressed="false">贸易</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;left:-9999px">搜索观察清单</span>
+          <input type="search" id="searchInput" placeholder="搜索条目，如：豆油、出口、低碳信用" aria-label="搜索观察清单">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 8 条观察条目。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="政策" data-text="强制掺混义务 低碳燃料标准 州级信用">
+          <div class="article-top"><span class="tag">政策</span><span>更新于 2026-11-28</span></div>
+          <h3>强制掺混义务进入新一轮配额讨论，汽油端掺混比例成焦点</h3>
+          <p>配额调整将直接影响汽油零售商是否愿意大规模引入更高比例生物柴油调和组分。业内关注点集中在掺混信用如何跨州结算，以及中小型加油站获得储运补贴的可能性。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="86">👍 赞 <span>86</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="原料" data-text="豆油 废弃油脂 动物脂肪 原料结构">
+          <div class="article-top"><span class="tag">原料</span><span>更新于 2026-11-22</span></div>
+          <h3>豆油在生物柴油原料中的占比继续回落，废弃油脂供应吃紧</h3>
+          <p>压榨利润与出口需求共同推高豆油价格，部分装置转向性价比更高的动物脂肪与废弃油脂。但回收体系分散、品质波动大，导致预处理装置排队现象普遍。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="64">👍 赞 <span>64</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="产能" data-text="再生柴油 装置扩建 港口物流">
+          <div class="article-top"><span class="tag">产能</span><span>更新于 2026-11-19</span></div>
+          <h3>墨西哥湾沿岸新增装置投产，再生柴油与生物柴油共线运行</h3>
+          <p>新装置把生物柴油生产线与加氢处理能力组合在同一园区，可根据信用价格在柴油调和组分和航空燃油组分之间切换，显著提高开工弹性。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="112">👍 赞 <span>112</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="贸易" data-text="出口 巴西 欧盟 反倾销">
+          <div class="article-top"><span class="tag">贸易</span><span>更新于 2026-11-14</span></div>
+          <h3>出口流向重排：欧盟反规避调查后，货物流向出现新路径</h3>
+          <p>受欧盟对进口生物柴油审查趋严影响，部分贸易商把目光转向亚太和拉美市场。出口结构的调整让原本依赖单一市场的港口仓储与船期安排压力增大。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="47">👍 赞 <span>47</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="政策" data-text="碳强度 信用市场 清洁燃料标准">
+          <div class="article-top"><span class="tag">政策</span><span>更新于 2026-11-09</span></div>
+          <h3>低碳信用价格波动加剧，装置开工率跟着信用曲线走</h3>
+          <p>当信用价格回落，部分边际产能会选择降负荷或检修。信用市场因此成为观察美国佬大搞生物柴油节奏最灵敏的窗口之一，月度成交价差值得持续跟踪。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="38">👍 赞 <span>38</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="原料" data-text="棕榈油残余物 进口原料 溯源">
+          <div class="article-top"><span class="tag">原料</span><span>更新于 2026-11-05</span></div>
+          <h3>进口棕榈油残余物的溯源审核趋严，合规文件成门槛</h3>
+          <p>监管要求更完整的供应链文件与碳足迹核算资料，促使进口商把采购转向可核查的长期合同。原料合规成本正在向产业链上游分摊。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="55">👍 赞 <span>55</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="产能" data-text="预处理 脱胶 除杂 技改">
+          <div class="article-top"><span class="tag">产能</span><span>更新于 2026-10-29</span></div>
+          <h3>预处理技改成为瓶颈：脱胶除杂能力决定有效产能上限</h3>
+          <p>废弃油脂含水、含杂与酸值偏高，预处理能力不足会让后段反应器无法满负荷。多家企业把技改投入转向原料净化，而非单纯扩建反应釜。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="73">👍 赞 <span>73</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="贸易" data-text="海运 铁路 多式联运 港区仓储">
+          <div class="article-top"><span class="tag">贸易</span><span>更新于 2026-10-21</span></div>
+          <h3>港区仓储与铁路专用线成为新的竞争要素</h3>
+          <p>原料到厂与成品出港的物流成本，足以吃掉一半以上的加工毛利。拥有铁路专用线和液罐车吞吐能力的园区，在原料竞价中具备明显优势。</p>
+          <div class="article-actions">
+            <button class="mini like" data-count="41">👍 赞 <span>41</span></button>
+            <button class="mini fav">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Risks</span>
+        <h2>风险与争议：美国佬大搞生物柴油留下的三道难题</h2>
+        <p>产能扩张的快感背后，是原料、认证与基础设施的慢性问题。这些问题不会因为产量上升而自动消失。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">原料竞争</span>
+            <h3>与食用市场争地的讨论持续</h3>
+            <p>豆油既是食用油也是生物柴油原料，价格联动让食品和燃料互相挤压。行业需要用废弃油脂和替代原料的提高来缓解争议，但回收率提升需要长期体系投入。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">认证风险</span>
+            <h3>原料溯源与碳核算造假风险</h3>
+            <p>低碳认证依赖完整的进口、加工与转运记录。链条越长，核查难度越大，一旦出现虚假申报，涉及的不只是单笔交易，而是整个信用体系的公信力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">基础设施</span>
+            <h3>掺混与加油环节改造成本偏高</h3>
+            <p>高比例生物柴油对储罐材质、过滤系统和低温流动性有要求。零售端改造投资大、回收周期长，需要政策与供应链共同分担，否则高掺混只能停留在炼厂端。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-grid">
+      <div>
+        <h2>把生物柴油看成一个完整的产业链系统</h2>
+        <p>美国佬大搞生物柴油的影响不止于燃料本身：它改变了大豆压榨的利润分配，重塑了餐饮废油的回收价格，也让港口、铁路和化工园区重新评估自己的定位。持续跟踪政策配额、信用价格与原料到厂价这三条线，比单看产量数字更有参考价值。</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="#watchlist">返回观察清单</a>
+        <button class="btn btn-ghost" id="shareBtn" style="margin-top:.7rem;background:#fff;color:var(--brand);border-color:var(--line)">分享本页提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答：关于美国佬大搞生物柴油的六个问题</h2>
+        <p>点击问题展开，了解生物柴油与再生柴油的区别、原料结构和政策依赖等基础判断。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">生物柴油和再生柴油有什么不同？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>生物柴油主要通过酯交换工艺制成脂肪酸甲酯，与石化柴油掺混使用；再生柴油通过加氢处理得到与石化柴油更接近的组分，可在更高比例下直接使用。两者在原料端高度重叠，在装置端则经常共线安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么废油比豆油更受欢迎？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>废弃油脂的碳强度通常更低，能换取更多低碳信用，同时不占用食用油脂的供给。难点在于含水、含杂和酸值波动，需要预处理能力匹配，否则会拖累后段反应效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美国佬大搞生物柴油主要依赖哪些政策？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要是联邦层面的可再生燃料掺混义务与州层面的低碳燃料标准，配套信用交易机制。政策共同决定合规成本与信用价格，进而影响装置开工与原料采购节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产能扩张会不会带来闲置风险？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>存在边际产能闲置的可能。当信用价格回落、原料到厂价上涨时，成本靠后的装置会主动降负荷。判断风险的关键是看有效产能，也就是预处理、仓储和物流配套齐全的产能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">出口格局变化对价格有什么影响？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>出口目的地的调整会改变区域供需平衡。货流转向意味着部分市场溢价收窄、另一些市场报价抬升，同时船期与仓储安排的成本也会重新分配，最终反映在到厂价与信用报价上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通车主能感受到什么变化？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>消费端最常见的变化是柴油调和组分结构的调整，以及部分站点标识的更新。高比例掺混受低温流动性和车桩兼容性限制，短期更可能先在商用车队和特定区域试点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>美国佬大搞生物柴油 · 产业观察站</h4>
+        <p style="margin:.4rem 0 0;color:#a9c9c4">聚焦美国佬大搞生物柴油背后的政策、原料、产能与贸易变化，提供可核对的产业线索与判断框架。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">产业概览</a></li>
+          <li><a href="#drivers">三大驱动</a></li>
+          <li><a href="#data">数据面板</a></li>
+          <li><a href="#watchlist">观察清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#risk">风险与争议</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美国佬大搞生物柴油 产业观察站 · 内容仅作行业交流参考</span>
+      <span>生物柴油 · 再生柴油 · 低碳燃料 · 原料溯源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "美国佬大搞生物柴油 产业观察站",
+      "url": "https://example.com/biodiesel-us",
+      "description": "关注美国佬大搞生物柴油相关政策、原料、产能与贸易变化的产业观察专题。",
+      "foundingDate": "2021-05-18"
+    },
+    {
+      "@type": "WebSite",
+      "name": "美国佬大搞生物柴油",
+      "url": "https://example.com/biodiesel-us",
+      "inLanguage": "zh-CN",
+      "about": ["生物柴油", "再生柴油", "低碳燃料", "废弃油脂"],
+      "publisher": {"@type": "Organization", "name": "美国佬大搞生物柴油 产业观察站"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question","name":"生物柴油和再生柴油有什么不同？","acceptedAnswer":{"@type":"Answer","text":"生物柴油主要通过酯交换工艺制成脂肪酸甲酯，与石化柴油掺混使用；再生柴油通过加氢处理得到更接近石化柴油的组分，可在更高比例下直接使用。"}},
+        {"@type": "Question","name":"为什么废油比豆油更受欢迎？","acceptedAnswer":{"@type":"Answer","text":"废弃油脂碳强度通常更低，可换取更多低碳信用，同时不占用食用油脂供给，但需要预处理能力匹配。"}},
+        {"@type": "Question","name":"美国佬大搞生物柴油主要依赖哪些政策？","acceptedAnswer":{"@type":"Answer","text":"联邦层面的可再生燃料掺混义务与州层面的低碳燃料标准，并配套信用交易机制。"}},
+        {"@type": "Question","name":"产能扩张会不会带来闲置风险？","acceptedAnswer":{"@type":"Answer","text":"当信用价格回落、原料到厂价上涨时，成本靠后的装置会主动降负荷，有效产能取决于预处理、仓储与物流配套。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 2. 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('.article'));
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(art){
+      var catOk = currentFilter === '全部' || art.dataset.cat === currentFilter;
+      var textAll = (art.dataset.text + ' ' + art.textContent).toLowerCase();
+      var kwOk = !kw || textAll.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      art.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 条观察条目' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    if(shown === 0){
+      filterNote.textContent = '没有匹配的条目，试试搜索“豆油”“出口”或切换到“全部”。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 3. 点赞数变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('active');
+      span.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 5. 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#watchlist';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  /* 6. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可将本页地址发送给同事或讨论组');
+  });
+
+  /* 7. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
